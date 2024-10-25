@@ -11,3 +11,9 @@ My initial choices for this will be [nlohmann json](https://github.com/nlohmann/
 Sketch of classes
 
 ![UbuntuFetchClassSketch](https://github.com/user-attachments/assets/fba0cf0d-1c69-4553-9785-459013f173c9)
+
+# Class Diagram
+
+Current class diagram
+
+![image](https://github.com/user-attachments/assets/72af4e15-7d45-4596-bbf4-afc47b31f2c5)
