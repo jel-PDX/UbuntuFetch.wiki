@@ -24,4 +24,4 @@ Here are the definitions of the acceptance criteria, derived from the requiremen
 * User can retrieve a list of all currently supported Ubuntu releases
 * User can retrieve the current Ubuntu LTS version
 * User can return the sha256 of the disk1.img item of a given Ubuntu release
-* User can build the executable on Linux, macOS, and Windows, by using CMake following the readme
+* User can build the executable on Linux, macOS, and Windows, by using CMake and following the readme
