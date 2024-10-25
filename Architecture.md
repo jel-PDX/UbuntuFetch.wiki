@@ -6,6 +6,8 @@ The assignment documentation also suggests using JSON parser or HTTP downloader 
 
 My initial choices for this will be [nlohmann json](https://github.com/nlohmann/json) for the JSON library, and [libcurl](https://github.com/curl/curl) for the HTTP library.
 
+In addition to these technologies, I have made the decision to also do unit testing. I have decided I will pull in the [catch2](https://github.com/catchorg/Catch2) framework for that.
+
 # Initial Architecture Proposal
 
 Sketch of classes
