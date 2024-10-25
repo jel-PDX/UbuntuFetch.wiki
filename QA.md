@@ -26,8 +26,8 @@ Here are the definitions of the acceptance criteria, derived from the requiremen
 * User can return the sha256 of the disk1.img item of a given Ubuntu release
 * User can build the executable on Linux, macOS, and Windows, by using CMake and following the readme
 
-As of [commit d03e484](https://github.com/jel-PDX/UbuntuFetch/commit/d03e484838cf1680303340f66408f37008a56fbd), the acceptance criteria passes on:
+As of [commit dca1084](https://github.com/jel-PDX/UbuntuFetch/commit/dca10842a6c3b6f9ac98d272460110f060a09be6), these acceptance criteria passes on:
 
 - [x] Linux
 - [x] macOS
-- [ ] Windows
+- [x] Windows
