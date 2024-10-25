@@ -22,7 +22,7 @@ Current class diagram
 
 # Methods
 
-The ubuntuFetch class implements five major methods, three of which are related to the assignment requirements, and two of which are private helper methods that the public methods use to pull in data using libcurl.
+The ubuntuFetch class implements five methods, three of which the methods outlined in the assignment requirements, and two of which are private helper methods that the public methods use to pull in data using libcurl.
 
 ## `string fetchUbuntuCloudImage()`
 
